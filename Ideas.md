@@ -9,3 +9,5 @@ I will use this space to jot down ideas that have been suggested to me so I can 
 - Embedding directory wildcards
 
 - Add "Embedding editor" tab
+
+- use openCLIP to generate random prompts
