@@ -4,10 +4,10 @@ I will use this space to jot down ideas that have been suggested to me so I can 
 
 - "Paste-and-click" modules : Get similarity , blend embeddings ,  compact embedding inspector , compact synonymizer
 
-- Chatbot integration
+- Chatbot integration : https://github.com/Qrange-group/SUR-adapter
 
 - Embedding directory wildcards
 
-- Add "Embedding editor" tab
+- Add "Embedding editor" tab : https://github.com/CodeExplode/stable-diffusion-webui-embedding-editor
 
 - use openCLIP to generate random prompts
