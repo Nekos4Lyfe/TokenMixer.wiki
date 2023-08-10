@@ -13,3 +13,5 @@ I will use this space to jot down ideas that have been suggested to me so I can 
 - use openCLIP to generate random prompts
 
 - use NLTK to generate (prompt) sentences : https://github.com/stevekaplan123/python_sentence_generator/tree/master
+
+- Add ChromaDB database https://github.com/chroma-core/chroma
