@@ -2,6 +2,10 @@ I will use this space to jot down ideas that have been suggested to me so I can 
 
 - SDXL compatibility is a priority among userbase
 
+- Randomly sample a larger embedding into a smaller embedding
+
+-Embedding vector wildcards
+
 - Need better alternative to XYZ plot for "Roll Mode"
 
 - Checkbox for synonymize to filter out all token words
