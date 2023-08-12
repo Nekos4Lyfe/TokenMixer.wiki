@@ -1,5 +1,9 @@
 I will use this space to jot down ideas that have been suggested to me so I can keep things organized.
 
+- SDXL compatibility is a priority among userbase
+
+- Need better alternative to XYZ plot for "Roll Mode"
+
 - Checkbox for synonymize to filter out all token words
 
 - "Paste-and-click" modules : Get similarity , blend embeddings ,  compact embedding inspector , compact synonymizer
