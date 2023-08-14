@@ -2,6 +2,8 @@ I will use this space to jot down ideas that have been suggested to me so I can 
 
 - SDXL compatibility is a priority among userbase
 
+- Inverse NSFW filter :D ! 
+
 -Embedding dropdown in UI
 
 - Randomly sample a larger embedding into a smaller embedding
